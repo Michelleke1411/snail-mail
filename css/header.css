@@ -1,3 +1,27 @@
-header{
-    background-color: #f8f9fa
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo img {
+    width: 400px;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+header a {
+    text-decoration: none;
+    color: #2794bf;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+header a:hover {
+    text-decoration: underline;
 }
