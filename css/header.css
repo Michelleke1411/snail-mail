@@ -17,13 +17,22 @@ nav {
     gap: 30px;
 }
 
-header a {
+nav a {
     text-decoration: none;
     color: #2794bf;
     font-weight: bold;
     font-size: 18px;
 }
 
-header a:hover {
+nav a:hover {
     text-decoration: underline;
+    color: SteelBlue;
+}
+
+nav svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
 }

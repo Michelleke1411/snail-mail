@@ -8,7 +8,7 @@ main {
   align-items: stretch;
 }
 
-.content {
+.content, .cancellation-container, .contact-container, .terms-container,.legal-container, .privacy-container {
   max-width: 700px;
   padding: 2rem;
   margin: 0 auto;
@@ -17,8 +17,6 @@ main {
     width: 100%;
     height: 400px;
     position: relative;
-    left: 50%;
-    margin-left: -50vw;
     overflow: hidden;
 }
 .slide {
@@ -28,7 +26,7 @@ main {
     object-fit: cover;
     opacity: 0;
     animation: slideshow 15s infinite;
-    transform: scale(1.4);
+    transform: scale(1.3);
 }
 .slide:nth-child(1) {
     animation-delay: 0s;
