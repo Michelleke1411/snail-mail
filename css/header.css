@@ -1,32 +1,32 @@
 header {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-bottom: 0;
-    padding-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0;
+  padding-bottom: 0;
 }
 
 .logo img {
-    width: 400px;
-    height: auto;
+  width: 400px;
+  height: auto;
 }
 
 nav {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
 }
 
 nav a {
-    text-decoration: none;
-    color: #2794bf;
-    font-weight: bold;
-    font-size: 18px;
+  text-decoration: none;
+  color: #2794bf;
+  font-weight: bold;
+  font-size: 18px;
 }
 
 nav a:hover {
-    text-decoration: underline;
-    color: SteelBlue;
+  text-decoration: underline;
+  color: SteelBlue;
 }
 
 nav svg {
@@ -35,4 +35,44 @@ nav svg {
   fill: none;
   stroke: currentColor;
   stroke-width: 2;
+}
+
+/* Responsive Styles */
+@media (max-width: 1000px) {
+  .logo img {
+    width: min(80vw, 25rem);
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  nav a {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 670px) {
+  .logo img {
+    width: min(85vw, 22rem);
+  }
+
+  nav {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: center;
+    gap: 0.75rem 1rem;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+  }
+
+  nav svg {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
 }
