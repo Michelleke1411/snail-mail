@@ -1,11 +1,15 @@
 body {
   background-color: #fdf0e6;
   margin: 0;
+  min-height: 100vh; /* Makes the page at least as tall as the browser window */
+  display: flex; /* Places the page sections in a flexible layout */
+  flex-direction: column; /* Stacks the header, main content, and footer vertically */
 }
 main {
   display: flex;
   flex-direction: column;
   align-items: stretch;
+  flex: 1; /* Fills available space and pushes the footer to the bottom */
 }
 
 .content,
@@ -48,22 +52,33 @@ main {
   animation-delay: 10s;
 }
 @keyframes slideshow {
-  0%,
-  5% {
-    opacity: 0;
+  0% {
+    opacity: 1;
     transform: translateX(100%);
   }
-  10%,
+  3% {
+    opacity: 1;
+    transform: translateX(0);
+  }
   30% {
     opacity: 1;
     transform: translateX(0);
   }
-  35%,
-  100% {
+  33.3% {
+    opacity: 1;
+    transform: translateX(-100%);
+  }
+  33.4%,
+  99.9% {
     opacity: 0;
     transform: translateX(-100%);
   }
+  100% {
+    opacity: 1;
+    transform: translateX(100%);
+  }
 }
+
 .banner-text {
   position: absolute;
   top: 50%;
