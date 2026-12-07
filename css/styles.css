@@ -1,15 +1,16 @@
 body {
   background-color: #fdf0e6;
   margin: 0;
-  min-height: 100vh; /* Makes the page at least as tall as the browser window */
-  display: flex; /* Places the page sections in a flexible layout */
-  flex-direction: column; /* Stacks the header, main content, and footer vertically */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
+
 main {
   display: flex;
   flex-direction: column;
-  align-items: stretch;
-  flex: 1; /* Fills available space and pushes the footer to the bottom */
+  align-items: center;
+  flex: 1;
 }
 
 .content,
@@ -19,17 +20,21 @@ main {
 .legal-container,
 .privacy-container,
 .shopping-cart-container {
+  box-sizing: border-box;
+  width: 100%;
   max-width: 700px;
   padding: 2rem;
   margin: 0 auto;
   text-align: center;
 }
+
 .slideshow-container {
   width: 100%;
-  height: 500px;
+  aspect-ratio: 4.2/1;
   position: relative;
   overflow: hidden;
 }
+
 .slide {
   position: absolute;
   inset: 0;
@@ -38,42 +43,51 @@ main {
 }
 
 .slide img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transform: scaleY(1.3);
+  object-fit: fill;
 }
+
 .slide:nth-child(1) {
   animation-delay: 0s;
 }
+
 .slide:nth-child(2) {
   animation-delay: 5s;
 }
+
 .slide:nth-child(3) {
   animation-delay: 10s;
 }
+
 @keyframes slideshow {
   0% {
     opacity: 1;
     transform: translateX(100%);
   }
+
   3% {
     opacity: 1;
     transform: translateX(0);
   }
+
   30% {
     opacity: 1;
     transform: translateX(0);
   }
+
   33.3% {
     opacity: 1;
     transform: translateX(-100%);
   }
+
   33.4%,
   99.9% {
     opacity: 0;
     transform: translateX(-100%);
   }
+
   100% {
     opacity: 1;
     transform: translateX(100%);
@@ -82,110 +96,39 @@ main {
 
 .banner-text {
   position: absolute;
+  z-index: 1;
   top: 50%;
-  left: 14%;
+  left: 8%;
+  width: 38%;
+  max-height: 100%;
+  box-sizing: border-box;
   transform: translateY(-50%);
   color: #2794bf;
+  text-align: center;
 }
-/* Desktop */
+
 .banner-text h2 {
+  margin: 0 0 8px;
   font-size: 2.4rem;
+  line-height: 1.05;
 }
 
 .banner-text p {
-  font-size: 1.2rem;
-}
-@media (min-width: 1001px) and (max-width: 1400px) {
-  .banner-text {
-    left: 8%;
-  }
-  .banner-text h2 {
-    max-width: 14rem;
-  }
-}
-@media (max-width: 1000px) {
-  .slideshow-container {
-    height: clamp(16rem, 55vw, 30rem);
-  }
-
-  .banner-text {
-    top: 50%;
-    bottom: auto;
-    left: 2%;
-    width: 38%;
-    transform: translateY(-50%);
-  }
-
-  .banner-text h2 {
-    max-width: 10rem;
-    font-size: clamp(2rem, 3vw, 1.8rem);
-  }
-
-  .banner-text p {
-    font-size: clamp(0.75rem, 1.5vw, 0.95rem);
-  }
-
-  .content,
-  .cancellation-container,
-  .contact-container,
-  .terms-container,
-  .legal-container,
-  .privacy-container {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 1.5rem;
-  }
-}
-
-@media (max-width: 670px) {
-  .slideshow-container {
-    height: 18rem;
-  }
-
-  .banner-text {
-    left: 2%;
-    width: 38%;
-  }
-
-  .banner-text h2 {
-    max-width: 7rem;
-    font-size: clamp(0.85rem, 3vw, 1rem);
-    line-height: 1.1;
-  }
-
-  .banner-text p {
-    max-width: 8rem;
-    font-size: 0.55rem;
-    line-height: 1.3;
-  }
-
-  .content,
-  .cancellation-container,
-  .contact-container,
-  .terms-container,
-  .legal-container,
-  .privacy-container {
-    padding: 1rem;
-  }
-
-  h1 {
-    font-size: 1.6rem;
-  }
-
-  p {
-    font-size: 0.9rem;
-    line-height: 1.4;
-  }
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.3;
 }
 
 .subscription-subcontainer {
-  text-align: center;
-  background-color: SteelBlue;
-  border-radius: 10px;
-  color: #fdf0e6;
+  box-sizing: border-box;
+  width: 100%;
   max-width: 1000px;
   padding: 25px 40px;
   margin: 20px auto 40px;
+  background-color: steelblue;
+  border-radius: 10px;
+  color: #fdf0e6;
+  text-align: center;
   line-height: 1.6;
 }
 
@@ -197,21 +140,119 @@ main {
 .subscription-plans {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 25px;
   padding: 20px;
-  flex-wrap: wrap;
 }
 
 .subscription-plan {
-  background-color: #fdf0e6;
-  border-radius: 20px;
+  box-sizing: border-box;
+  width: 250px;
   padding: 25px;
-  width: 200px;
-  text-align: center;
+  background-color: #fdf0e6;
   border: 2px solid steelblue;
+  border-radius: 20px;
+  text-align: center;
+  transition:
+    background-color 200ms ease,
+    transform 200ms ease;
 }
+
 .subscription-plan:hover {
   background-color: #e2edf5;
   transform: translateY(-5px);
   cursor: pointer;
+}
+
+@media (min-width: 1001px) and (max-width: 1400px) {
+  .banner-text {
+    left: 8%;
+  }
+
+  .banner-text h2 {
+    max-width: 14rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .banner-text {
+    left: 5%;
+    width: 40%;
+  }
+
+  .banner-text h2 {
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+  }
+
+  .banner-text p {
+    font-size: 0.8rem;
+  }
+
+  .content,
+  .cancellation-container,
+  .contact-container,
+  .terms-container,
+  .legal-container,
+  .privacy-container,
+  .shopping-cart-container {
+    padding: 1.5rem;
+  }
+
+  .subscription-subcontainer {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 670px) {
+  .banner-text {
+    left: 8%;
+    width: 40%;
+  }
+
+  .banner-text h2 {
+    max-width: 7rem;
+    font-size: 0.8rem;
+    line-height: 1.05;
+    margin-bottom: 3px;
+  }
+
+  .banner-text p {
+    max-width: 8rem;
+    font-size: 0.5rem;
+    line-height: 1.1;
+  }
+
+  .content,
+  .cancellation-container,
+  .contact-container,
+  .terms-container,
+  .legal-container,
+  .privacy-container,
+  .shopping-cart-container {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .subscription-subcontainer {
+    padding: 20px 16px;
+  }
+
+  .subscription-plans {
+    gap: 16px;
+    padding: 12px 0;
+  }
+
+  .subscription-plan {
+    width: 100%;
+    max-width: 320px;
+  }
 }
