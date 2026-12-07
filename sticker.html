@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="css/footer.css" />
   </head>
   <body>
-    <header>
+     <header>
       <div class="logo">
         <a href="index.html">
           <img
@@ -23,67 +23,82 @@
         <a href="postcard.html">Postcards</a>
         <a href="sticker.html">Stickers</a>
         <a href="paper.html">Note Paper</a>
-        <a href="shopping-cart.html" aria-label="Shopping cart">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"
-            />
-            <circle cx="10" cy="21" r="1" />
-            <circle cx="19" cy="21" r="1" />
-          </svg>
-        </a>
-        <a href="#" aria-label="Profile">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="4" />
-            <path d="M4 21a8 8 0 0 1 16 0" />
-          </svg>
-        </a>
+        <div class="shopping-cart-icon">
+          <a href="shopping-cart.html" aria-label="Shopping cart">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"
+              />
+              <circle cx="10" cy="21" r="1" />
+              <circle cx="19" cy="21" r="1" />
+            </svg>
+          </a>
+        </div>
+        <div class="profile-icon">
+          <a href="#" aria-label="Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21a8 8 0 0 1 16 0" />
+            </svg>
+          </a>
+        </div>
       </nav>
     </header>
     <main>
-      <div class="product-grid">
-        <div class="product">
-          <img src="images/sticker/Austria_Sticker.png" alt="Austria Sticker" />
-          <h3>Austria Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img src="China_Sticker.png" alt="China Sticker" />
-          <h3>China Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img src="images/sticker/Japan_Sticker.png" alt="Japan Sticker" />
-          <h3>Japan Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img src="images/sticker/Italy_Sticker.png" alt="Italy Sticker" />
-          <h3>Italy Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img src="images/sticker/Paris_Sticker.png" alt="Paris Sticker" />
-          <h3>Paris Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img
-            src="images/sticker/Kyrgyzstan_Sticker.png"
-            alt="Kyrgyzstan Sticker"
-          />
-          <h3>Kyrgyzstan Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img src="images/sticker/Peru_Sticker.png" alt="Peru Sticker" />
-          <h3>Peru Sticker</h3>
-          <p>Price: €3.99</p>
-        </div>
-        <div class="product">
-          <img src="images/sticker/Taiwan_Sticker.png" alt="Taiwan Sticker" />
-          <h3>Taiwan Sticker</h3>
-          <p>Price: €3.99</p>
+      <div class="product-container">
+        <h1>Stickers</h1>
+        <p>
+          Our stickers are perfect for decorating your letters, notes, and
+          messages. Each design features our little snail bringing a touch of
+          joy to every page.
+        </p>
+        <div class="product-grid">
+          <div class="product sticker">
+            <img
+              src="images/sticker/Austria_Sticker.png"
+              alt="Austria Sticker"
+            />
+            <h3>Austria Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img src="images/sticker/China_Sticker.png" alt="China Sticker" />
+            <h3>China Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img src="images/sticker/Japan_Sticker.png" alt="Japan Sticker" />
+            <h3>Japan Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img src="images/sticker/Italy_Sticker.png" alt="Italy Sticker" />
+            <h3>Italy Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img src="images/sticker/Paris_Sticker.png" alt="Paris Sticker" />
+            <h3>Paris Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img
+              src="images/sticker/Kyrgyzstan_Sticker.png"
+              alt="Kyrgyzstan Sticker"
+            />
+            <h3>Kyrgyzstan Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img src="images/sticker/Peru_Sticker.png" alt="Peru Sticker" />
+            <h3>Peru Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
+          <div class="product sticker">
+            <img src="images/sticker/Taiwan_Sticker.png" alt="Taiwan Sticker" />
+            <h3>Taiwan Sticker</h3>
+            <p class="price">3.99€</p>
+          </div>
         </div>
       </div>
     </main>

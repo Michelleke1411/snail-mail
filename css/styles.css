@@ -17,7 +17,8 @@ main {
 .contact-container,
 .terms-container,
 .legal-container,
-.privacy-container {
+.privacy-container,
+.shopping-cart-container {
   max-width: 700px;
   padding: 2rem;
   margin: 0 auto;
@@ -177,44 +178,40 @@ main {
   }
 }
 
-
-.subscription-subcontainer{
-    text-align: center ;
+.subscription-subcontainer {
+  text-align: center;
   background-color: SteelBlue;
   border-radius: 10px;
   color: #fdf0e6;
-   max-width: 1000px;
-    text-align: center;
-    padding: 25px 40px;
-    margin: 20px auto 40px;
-    line-height: 1.6;
+  max-width: 1000px;
+  padding: 25px 40px;
+  margin: 20px auto 40px;
+  line-height: 1.6;
 }
 
-
 .Abo {
-    color: steelblue;
-    text-align: center;
+  color: steelblue;
+  text-align: center;
 }
 
 .subscription-plans {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    padding: 20px;
-    flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+  flex-wrap: wrap;
 }
 
 .subscription-plan {
-    background-color: #fdf0e6;;
-    border-radius: 20px;
-    padding: 25px;
-    width: 200px;
-    text-align: center;
-    border: 2px solid steelblue;
+  background-color: #fdf0e6;
+  border-radius: 20px;
+  padding: 25px;
+  width: 200px;
+  text-align: center;
+  border: 2px solid steelblue;
 }
 .subscription-plan:hover {
-    background-color: #e2edf5;
-    transform: translateY(-5px);
-    cursor: pointer;
+  background-color: #e2edf5;
+  transform: translateY(-5px);
+  cursor: pointer;
 }
-

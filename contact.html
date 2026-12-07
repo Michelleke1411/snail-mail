@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="css/header.css" />
     <link rel="stylesheet" href="css/footer.css" />
   </head>
-
   <body>
     <header>
       <div class="logo">
@@ -24,42 +23,41 @@
         <a href="postcard.html">Postcards</a>
         <a href="sticker.html">Stickers</a>
         <a href="paper.html">Note Paper</a>
-        <a href="shopping-cart.html" aria-label="Shopping cart">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"
-            />
-            <circle cx="10" cy="21" r="1" />
-            <circle cx="19" cy="21" r="1" />
-          </svg>
-        </a>
-        <a href="#" aria-label="Profile">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="8" r="4" />
-            <path d="M4 21a8 8 0 0 1 16 0" />
-          </svg>
-        </a>
+        <div class="shopping-cart-icon">
+          <a href="shopping-cart.html" aria-label="Shopping cart">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 8H6"
+              />
+              <circle cx="10" cy="21" r="1" />
+              <circle cx="19" cy="21" r="1" />
+            </svg>
+          </a>
+        </div>
+        <div class="profile-icon">
+          <a href="#" aria-label="Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21a8 8 0 0 1 16 0" />
+            </svg>
+          </a>
+        </div>
       </nav>
     </header>
-
     <main class="contact-container">
       <section class="contact-intro">
         <h1>Get in Touch!</h1>
-
         <p>
           Have a question, a suggestion or just want to say hello? We'd love to
           hear from you!
         </p>
-
         <p>
           Whether you have questions about your subscription, an order or our
           products, our team is happy to help.
         </p>
       </section>
-
       <section class="contact-form-section">
         <h2>Send Us a Message</h2>
-
         <form action="#" method="post">
           <div class="form-group">
             <label for="name">Your Name</label>
@@ -71,7 +69,6 @@
               required
             />
           </div>
-
           <div class="form-group">
             <label for="email">Email Address</label>
             <input
@@ -82,7 +79,6 @@
               required
             />
           </div>
-
           <div class="form-group">
             <label for="subject">Subject</label>
             <select id="subject" name="subject" required>
@@ -94,7 +90,6 @@
               <option value="other">Other</option>
             </select>
           </div>
-
           <div class="form-group">
             <label for="message">Your Message</label>
             <textarea
@@ -105,28 +100,22 @@
               required
             ></textarea>
           </div>
-
           <button type="submit" class="btn">Send Message</button>
         </form>
       </section>
-
       <section class="contact-information">
         <h2>Other Ways to Reach Us</h2>
-
         <p>
           <strong>Email:</strong>
           hello@snailmailclub.example
         </p>
-
         <p>
           <strong>Customer Support:</strong>
           Monday – Friday, 9:00 AM – 5:00 PM
         </p>
-
         <p>We usually respond within 2–3 business days.</p>
       </section>
     </main>
-
     <footer>
       <ul>
         <li><a href="terms-and-conditions.html">Terms & Conditions</a></li>
