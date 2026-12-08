@@ -207,23 +207,7 @@ main {
   color: #704a35;
 }
 
-.cart-button {
-  display: inline-block;
-  padding: 12px 22px;
-  color: #fff;
-  background: #e96b5b;
-  border-radius: 24px;
-  font-weight: bold;
-  text-decoration: none;
-  transition:
-    background-color 200ms ease,
-    transform 200ms ease;
-}
 
-.cart-button:hover {
-  background: #d9574d;
-  transform: translateY(-2px);
-}
 
 @media (min-width: 1001px) and (max-width: 1400px) {
   .banner-text {
@@ -309,7 +293,7 @@ main {
 }
 .btn {
   display: inline-block;
-  background-color: #2794bf;
+  background-color: #d9574d;
   color: white;
   padding: 12px 30px;
   border-radius: 30px;
