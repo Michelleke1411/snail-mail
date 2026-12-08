@@ -18,15 +18,20 @@ nav {
 }
 
 nav a {
-  text-decoration: none;
-  color: #2794bf;
-  font-weight: bold;
+  color: #704a35;
   font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
 }
 
 nav a:hover {
-  text-decoration: underline;
-  color: SteelBlue;
+  color: #2794bf;
+}
+
+nav > :nth-child(-n+4) {
+  border-right: 1px solid #c6a78e;
+  padding-right: 25px;
 }
 
 nav svg {
