@@ -3,7 +3,7 @@ header {
   flex-direction: column;
   align-items: center;
   margin-bottom: 0;
-  padding-bottom: 0;
+  padding-bottom: clamp(1.5rem, 4vw, 4rem);
 }
 
 .logo img {
@@ -29,7 +29,7 @@ nav a:hover {
   color: #2794bf;
 }
 
-nav > :nth-child(-n+4) {
+nav > :nth-child(-n + 4) {
   border-right: 1px solid #c6a78e;
   padding-right: 25px;
 }
