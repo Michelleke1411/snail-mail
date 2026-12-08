@@ -306,24 +306,4 @@ main {
     line-height: 1.4;
   }
 
-  .subscription-subcontainer {
-    padding: 20px 16px;
-  }
-
-  .subscription-plans {
-    gap: 16px;
-    padding: 12px 0;
-  }
-
-  .subscription-plan {
-    width: 100%;
-    max-width: 320px;
-  }
-  .shopping-cart-container {
-    padding: 1rem;
-  }
-
-  .cart-empty {
-    padding: 1.5rem 1rem;
-  }
 }

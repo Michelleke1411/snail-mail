@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="css/header.css" />
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/subscription.css" />
     <title>Subscription | Snail Mail Club</title>
   </head>
   <body>
@@ -61,20 +62,71 @@
             <div class="subscription-plan">
               <h4>3 months</h4>
               <p>30 €</p>
+              <img src="images/logo/Japan_Set.png" alt="Japan Set" />
               <p>10 € per month</p>
             </div>
+
             <div class="subscription-plan">
               <h4>6 months</h4>
               <p>54 €</p>
+              <img src="images/logo/Taiwan_Set.png" alt="Taiwan Set" />
               <p>9 € per month</p>
             </div>
+
             <div class="subscription-plan">
               <h4>12 months</h4>
               <p>96 €</p>
+              <img src="images/logo/Peru_Set.png" alt="Peru Set" />
               <p>8 € per month</p>
             </div>
           </div>
         </div>
+      </div>
+
+      <div class="registration">
+        <h3>Become a Club Member</h3>
+        <p>A little surprise in your mailbox every month.</p>
+
+        <form class="registration-form">
+          <label for="plan">Choose your subscription</label>
+          <select id="plan" name="plan" required>
+            <option value="">Select your subscription</option>
+            <option value="3">3 months (30 €)</option>
+            <option value="6">6 months (54 €)</option>
+            <option value="12">12 months (96 €)</option>
+          </select>
+
+          <label for="firstname">First name</label>
+          <input type="text" id="firstname" name="firstname" required />
+
+          <label for="lastname">Last name</label>
+          <input type="text" id="lastname" name="lastname" required />
+
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="street">Street and house number</label>
+          <input type="text" id="street" name="street" required />
+
+          <label for="postcode">Postal code</label>
+          <input type="text" id="postcode" name="postcode" required />
+
+          <label for="city">City</label>
+          <input type="text" id="city" name="city" required />
+
+          <label for="country">Country</label>
+          <input type="text" id="country" name="country" required />
+
+          <label class="subscription-terms">
+            <input type="checkbox" name="terms" required />
+            <span
+              >I accept the
+              <a href="terms-and-conditions.html">Terms & Conditions</a>.
+            </span>
+          </label>
+
+          <button type="submit">Join the Club ♡</button>
+        </form>
       </div>
     </main>
     <footer>
