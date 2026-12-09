@@ -3,14 +3,25 @@ body {
   margin: 0;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
+  flex-direction: column; /* Stacks the header, main content, and footer */
 }
 
 main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  flex: 1;
+  flex: 1; /* Fills available space and pushes the footer down */
+}
+
+p,
+h2,
+h3,
+h1 {
+  color: #704a35;
+}
+
+p {
+  line-height: 1.7;
 }
 
 .content,
@@ -28,16 +39,30 @@ main {
   text-align: center;
 }
 
+.cancellation-container,
+.terms-container,
+.legal-container,
+.privacy-container {
+  background-color: #fffaf5;
+  border-radius: 24px;
+}
+
+.terms-container li,
+.privacy-container li {
+  color: #704a35;
+}
+/* Slideshow */
+
 .slideshow-container {
   width: 100%;
-  aspect-ratio: 4.2/1;
+  aspect-ratio: 4.2 / 1;
   position: relative;
   overflow: hidden;
 }
 
 .slide {
   position: absolute;
-  inset: 0;
+  inset: 0; /* Makes each slide fill the slideshow container */
   opacity: 0;
   animation: slideshow 15s infinite;
 }
@@ -95,7 +120,7 @@ main {
 }
 
 .banner-text {
-  position: absolute;
+  position: absolute; /* Places text over the slide image */
   z-index: 1;
   top: 50%;
   left: 8%;
@@ -119,57 +144,217 @@ main {
   line-height: 1.3;
 }
 
+.banner-text h2,
+.banner-text p {
+  color: #2794bf;
+}
+
+/* Subscription page */
+
+.subscription-container {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 2rem;
+}
+
 .subscription-subcontainer {
   box-sizing: border-box;
   width: 100%;
   max-width: 1000px;
-  padding: 25px 40px;
+  padding: 2.5rem 3rem;
   margin: 20px auto 40px;
-  background-color: steelblue;
-  border-radius: 10px;
-  color: #fdf0e6;
+  background: #e8f4f8;
+  border: 1px solid #d5e9ef;
+  border-radius: 24px;
+  color: #704a35;
   text-align: center;
   line-height: 1.6;
 }
 
+.subscription-subcontainer h3 {
+  margin: 0 0 1rem;
+  color: #704a35;
+  font-size: 2rem;
+}
+
+.subscription-subcontainer p {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
 .Abo {
-  color: steelblue;
+  color: #704a35;
   text-align: center;
+}
+
+.Abo h4 {
+  margin: 0 0 1rem;
+  color: #2794bf;
+  font-size: 1.5rem;
 }
 
 .subscription-plans {
   display: flex;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 25px;
+  align-items: stretch;
+  flex-wrap: wrap; /* Wraps plan cards onto another row when needed */
+  gap: 30px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
   padding: 20px;
+  box-sizing: border-box;
 }
 
 .subscription-plan {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
   box-sizing: border-box;
-  width: 250px;
-  padding: 25px;
-  background-color: #fdf0e6;
-  border: 2px solid steelblue;
-  border-radius: 20px;
+  width: 100%;
+  max-width: 320px;
+  padding: 20px;
+  background-color: #fffaf5;
+  border: 1px solid #efd3bf;
+  border-radius: 24px;
+  box-shadow: 0 8px 20px rgb(100 65 40 / 8%);
   text-align: center;
   transition:
-    background-color 200ms ease,
-    transform 200ms ease;
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.subscription-plan img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.subscription-plan h4 {
+  margin: 0;
+  color: #704b37;
+  font-size: 22px;
+}
+
+.subscription-plan p {
+  margin: 0;
+  color: #2495b5;
+  font-size: 18px;
+}
+
+.subscription-plan p:last-child {
+  color: #8b796b;
+  font-size: 14px;
 }
 
 .subscription-plan:hover {
-  background-color: #e2edf5;
   transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgb(112 74 53 / 16%);
+}
+
+/* Registration and contact forms */
+
+.registration,
+.contact-form-section {
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 750px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fffaf5;
+  border: 1px solid #efd3bf;
+  border-radius: 24px;
+  box-shadow: 0 8px 20px rgb(100 65 40 / 8%);
+}
+
+.registration h3,
+.contact-form-section h3 {
+  color: #704b37;
+  font-size: 24px;
+  text-align: center;
+}
+
+.registration p,
+.contact-form-section p {
+  margin-bottom: 30px;
+  color: #8b796b;
+  text-align: center;
+}
+
+.registration-form,
+.contact-form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.registration-form label,
+.contact-form-section label {
+  color: #704b37;
+  font-size: 16px;
+}
+
+.registration-form input:not([type="checkbox"]),
+.registration-form select,
+.contact-form-section input:not([type="checkbox"]),
+.contact-form-section select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #efd3bf;
+  border-radius: 10px;
+  background-color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.contact-form-section textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 160px;
+  max-height: 320px;
+  padding: 12px;
+  border: 1px solid #efd3bf;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #704b37;
+  font-family: inherit;
+  font-size: 16px;
+  field-sizing: content; /* Grows the textarea as the user types */
+  resize: none;
+  overflow-y: auto;
+}
+
+.contact-form-section textarea:focus {
+  outline: none;
+  border-color: #2794bf;
+  box-shadow: 0 0 0 3px rgb(39 148 191 / 15%);
+}
+
+.registration-form button,
+.contact-form-section button {
+  padding: 20px;
+  border: none;
+  font-size: 18px;
   cursor: pointer;
 }
+
+.registration-form button:hover,
+.contact-form-section button:hover {
+  background-color: #32678e;
+}
+
+/* Empty shopping cart */
+
 .shopping-cart-container {
   flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 2rem;
-  /* Uses the available main height to center the empty-cart message */
+  padding: 2rem; /* Centers the empty-cart message in the available space */
 }
 
 .cart-empty {
@@ -184,19 +369,6 @@ main {
   text-align: center;
 }
 
-.cart-empty-icon {
-  display: inline-flex;
-  width: 64px;
-  height: 64px;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 12px;
-  color: #e96b5b;
-  background: #fce5dc;
-  border-radius: 50%;
-  font-size: 2.5rem;
-}
-
 .cart-empty h1 {
   margin: 0 0 10px;
   color: #704a35;
@@ -207,13 +379,146 @@ main {
   color: #704a35;
 }
 
+/* Buttons */
 
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #d9574d;
+  border-radius: 30px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #1d7699;
+}
+
+/* Homepage collections */
+
+html {
+  scroll-behavior: smooth;
+}
+
+#collections {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.collection-card {
+  padding: 12px 12px 18px;
+  background: #fffaf5;
+  border: 1px solid #f1d8c5;
+  border-radius: 16px;
+  box-shadow: 0 5px 16px rgb(112 74 53 / 10%);
+  color: #704a35;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.collection-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgb(112 74 53 / 18%);
+}
+
+.collection-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.collection-card span {
+  color: #2794bf;
+  font-weight: bold;
+}
+
+#collections h2 {
+  margin-bottom: 25px;
+  color: #704a35;
+}
+
+/* Homepage club preview */
+
+.club-preview {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #dfeaf0;
+  border-radius: 16px;
+}
+
+.club-preview img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.club-text {
+  color: #704a35;
+  text-align: center;
+}
+
+/* Homepage welcome section */
+
+.welcome-content {
+  padding: 1.5rem 2rem;
+  color: #704a35;
+  line-height: 1.7;
+}
+
+.welcome-content h1 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: #704a35;
+  font-size: 2rem;
+}
+
+.welcome-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #2794bf;
+  font-size: 28px;
+}
+
+.welcome-decoration::before,
+.welcome-decoration::after {
+  content: "";
+  width: 80px;
+  height: 1px;
+  background-color: #c6a78e;
+}
+
+.welcome-subtitle {
+  color: #2794bf;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Responsive layout */
 
 @media (min-width: 1001px) and (max-width: 1400px) {
-  .banner-text {
-    left: 8%;
-  }
-
   .banner-text h2 {
     max-width: 14rem;
   }
@@ -244,11 +549,29 @@ main {
     padding: 1.5rem;
   }
 
+  .subscription-container {
+    padding: 1.5rem;
+  }
+
   .subscription-subcontainer {
     padding: 25px;
   }
-  .shopping-cart-container {
-    padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .club-preview {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .club-preview img {
+    width: 100%;
+  }
+
+  .collections-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -260,9 +583,9 @@ main {
 
   .banner-text h2 {
     max-width: 7rem;
+    margin-bottom: 3px;
     font-size: 0.8rem;
     line-height: 1.05;
-    margin-bottom: 3px;
   }
 
   .banner-text p {
@@ -281,6 +604,36 @@ main {
     padding: 1rem;
   }
 
+  .subscription-container {
+    padding: 1rem;
+  }
+
+  .subscription-subcontainer {
+    padding: 1.5rem 1rem;
+  }
+
+  .subscription-subcontainer h3 {
+    font-size: 1.5rem;
+  }
+
+  .subscription-plans {
+    gap: 16px;
+    padding: 12px 0;
+  }
+
+  .subscription-plan {
+    flex-basis: 100%;
+  }
+
+  .cart-empty {
+    padding: 1.5rem 1rem;
+  }
+
+  .welcome-content {
+    padding: 1rem;
+  }
+
+  .welcome-content h1,
   h1 {
     font-size: 1.6rem;
   }
@@ -288,139 +641,5 @@ main {
   p {
     font-size: 0.9rem;
     line-height: 1.4;
-  }
-
-}
-.btn {
-  display: inline-block;
-  background-color: #d9574d;
-  color: white;
-  padding: 12px 30px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  border: none;
-  transition: background-color 0.3s ease;
-}
-.btn:hover {
-  background-color: #1d7699;
-}
-html {
-  scroll-behavior: smooth;
-}
-
-#collections {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-.collections-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-.collection-card {
-  padding: 12px 12px 18px;
-  background: #fffaf5;
-  border: 1px solid #f1d8c5;
-  border-radius: 16px;
-  box-shadow: 0 5px 16px rgb(112 74 53 / 10%);
-  text-decoration: none;
-  text-align: center;
-  color: #704a35;
-  transition:
-    transform 220ms ease,
-    box-shadow 220ms ease;
-}
-.collection-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 24px rgb(112 74 53 / 18%);
-}
-.collection-card img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 8px;
-}
-.collection-card span {
-  color: #2794bf;
-  font-weight: bold;
-}
-
-#collections h2 {
-  color: #704a35;
-  margin-bottom: 25px;
-}
-
-.club-preview {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  align-items: center;
-  gap: 30px;
-  max-width: 1000px;
-  margin: 40px auto;
-  padding: 25px;
-  background-color: #dfeaf0;
-  border-radius: 16px;
-}
-
-.club-preview img {
-  display: block;
-  width: 100%;
-  border-radius: 12px;
-}
-
-.club-text {
-  text-align: center;
-  color: #704a35;
-}
-.welcome-content {
-  padding: 1.5rem 2rem;
-  color: #704a35;
-  line-height: 1.7;
-}
-
-.welcome-content h1 {
-  margin-top: 10px;
-  margin-bottom: 20px;
-  color: #704a35;
-  font-size: 2rem;
-}
-.welcome-decoration {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-  color: #2794bf;
-  font-size: 28px;
-}
-
-.welcome-decoration::before,
-.welcome-decoration::after {
-  content: "";
-  width: 80px;
-  height: 1px;
-  background-color: #c6a78e;
-}
-
-.welcome-subtitle {
-  color: #2794bf;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 0.8rem;
-}
-@media (max-width: 768px) {
-  .club-preview {
-    grid-template-columns: 1fr;
-    text-align: center;
-    gap: 20px;
-    padding: 20px;
-  }
-
-  .club-preview img {
-    width: 100%;
   }
 }
